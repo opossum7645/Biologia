@@ -1,12 +1,12 @@
 /* BIOLOGY MASTER service worker — generato in fase di build */
-const VERSION = '2e2dc5cd1c'
+const VERSION = 'e552e9d4f2'
 const CACHE = 'bm-' + VERSION
 const PRECACHE = [
  "./",
  "./index.html",
  "./assets/inter-greek-wght-normal-CkhJZR-_.woff2",
- "./assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
  "./assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+ "./assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
  "./assets/index-B4EeZ0Pe.css",
  "./assets/index-CIrlXWzx.js",
  "./icons/apple-touch-icon.png",
