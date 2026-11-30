@@ -18,7 +18,10 @@ I dati restano sul dispositivo (IndexedDB con copia di riserva). Esportazione/im
 
 ## Sviluppo
 
+Il codice sorgente è nella cartella `app/`; la radice del repository contiene il sito già compilato, pubblicato da GitHub Pages (branch `main`, cartella radice).
+
 ```bash
+cd app
 npm install
 npm run dev            # server di sviluppo
 npm run check:content  # verifica copertura del syllabus, link, quiz
@@ -34,18 +37,21 @@ Stack: Vite, React 18, TypeScript, Tailwind CSS, Lucide Icons, Inter (inclusa of
 
 Viewport **simulati** con Chromium/Playwright (non dispositivi fisici): 320×568, 375×667, 390×844, 430×932, 768×1024, 820×1180, 1024×1366, 1194×834, 1280×800, 1440×900, 1920×1080, più 600×900, 900×700, 1100×800 — 21 pagine ciascuno: nessun overflow orizzontale, nessun elemento fuori schermo, nessun errore JavaScript, controlli interattivi ≥ 40×40 px (principali ≥ 44 px). Test funzionali: persistenza, flashcard, quiz, simulazione con ricarica, piano, service worker e uso offline.
 
-## Deploy
+## Pubblicazione
 
-Il workflow `.github/workflows/deploy.yml` pubblica `dist/` su GitHub Pages a ogni push su `main` (abilitare Pages con sorgente "GitHub Actions" nelle impostazioni del repository).
+GitHub Pages pubblica il branch `main` dalla radice. Per aggiornare il sito:
+
+- automaticamente: a ogni push che modifica `app/`, il workflow `.github/workflows/deploy.yml` ricompila e aggiorna i file nella radice;
+- manualmente: `./publish.sh` (compila `app/` e copia la build nella radice), poi commit e push.
 
 ## Struttura
 
 ```
-src/content/    contenuti didattici (unità 1-7) e syllabus
-src/lib/        store e persistenza, SRS, statistiche, pianificatore, router
-src/pages/      schermate
-src/diagrams/   diagrammi interattivi
-scripts/        verifica contenuti, test responsive ed e2e, generazione icone
+app/src/content/    contenuti didattici (unità 1-7) e syllabus
+app/src/lib/        store e persistenza, SRS, statistiche, pianificatore, router
+app/src/pages/      schermate
+app/src/diagrams/   diagrammi interattivi
+app/scripts/        verifica contenuti, test responsive ed e2e, generazione icone
 ```
 
 I contenuti sono uno strumento di studio: confrontali sempre con i testi consigliati dal corso e verifica sul bando ufficiale formato e criteri dell'esame.

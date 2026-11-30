@@ -1,5 +1,5 @@
 node_modules
-dist
-test-results
-screenshots
+app/dist
+app/screenshots
+app/test-results
 *.log
