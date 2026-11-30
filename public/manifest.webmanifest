@@ -1,0 +1,24 @@
+{
+  "name": "BIOLOGY MASTER — Semestre Filtro",
+  "short_name": "BioMaster",
+  "description": "Piattaforma mobile-first per l'esame di Biologia del Semestre Filtro di Medicina 2026: lezioni, flashcard, quiz, simulazioni e piano di studio.",
+  "lang": "it",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101B2D",
+  "theme_color": "#101B2D",
+  "categories": ["education", "medical"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Continua a studiare", "url": "./#/studia" },
+    { "name": "Flashcard", "url": "./#/flashcard?mode=due" },
+    { "name": "Quiz del giorno", "url": "./#/quiz/sessione?mode=daily" }
+  ]
+}
